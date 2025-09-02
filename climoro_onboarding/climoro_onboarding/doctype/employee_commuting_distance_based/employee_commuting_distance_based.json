@@ -1,0 +1,110 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-08-25 15:03:24.697489",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "s_no",
+  "date",
+  "transport_mode",
+  "total_annual_distance",
+  "unit",
+  "vehicle_specific_emission_factor",
+  "ef_unit",
+  "total_emissions"
+ ],
+ "fields": [
+  {
+   "fieldname": "s_no",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "S.No",
+   "reqd": 1
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "transport_mode",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Transport Mode"
+  },
+  {
+   "fieldname": "total_annual_distance",
+   "fieldtype": "Float",
+   "label": "Total Annual Distance"
+  },
+  {
+   "default": "passenger-km",
+   "fieldname": "unit",
+   "fieldtype": "Data",
+   "label": "Unit"
+  },
+  {
+   "fieldname": "vehicle_specific_emission_factor",
+   "fieldtype": "Float",
+   "label": "Vehicle-Specific Emission Factor"
+  },
+  {
+   "default": "kg CO2e/p-km",
+   "fieldname": "ef_unit",
+   "fieldtype": "Data",
+   "label": "EF Unit"
+  },
+  {
+   "fieldname": "total_emissions",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Total Emissions",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-02 12:16:36.728980",
+ "modified_by": "Administrator",
+ "module": "Climoro Onboarding",
+ "name": "Employee Commuting Distance Based",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

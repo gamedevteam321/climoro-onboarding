@@ -24,7 +24,9 @@
   "eco2",
   "ech4",
   "en20",
-  "etco2eq"
+  "etco2eq",
+  "company",
+  "company_unit"
  ],
  "fields": [
   {
@@ -134,7 +136,7 @@
    "label": "Calculated Emissions"
   },
   {
-   "description": "Calculated CO2 Emission = (Distance Traveled / 10) \u00d7 EFCO2",
+   "description": "Calculated CO2 Emission = (Distance Traveled / 10) × EFCO2",
    "fieldname": "eco2",
    "fieldtype": "Float",
    "in_list_view": 1,
@@ -144,7 +146,7 @@
    "read_only": 1
   },
   {
-   "description": "Calculated CH4 Emission = (Distance Traveled / 10) \u00d7 EFCH4",
+   "description": "Calculated CH4 Emission = (Distance Traveled / 10) × EFCH4",
    "fieldname": "ech4",
    "fieldtype": "Float",
    "in_list_view": 1,
@@ -154,7 +156,7 @@
    "read_only": 1
   },
   {
-   "description": "Calculated N2O Emission = (Distance Traveled / 10) \u00d7 EFN20",
+   "description": "Calculated N2O Emission = (Distance Traveled / 10) × EFN20",
    "fieldname": "en20",
    "fieldtype": "Float",
    "in_list_view": 1,
@@ -173,12 +175,30 @@
    "label": "ETCO2eq",
    "precision": "2",
    "read_only": 1
+  },
+  {
+   "description": "Company name for scope reporting",
+   "fieldname": "company",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Company",
+   "reqd": 1
+  },
+  {
+   "description": "Unit identifier for scope reporting",
+   "fieldname": "company_unit",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Company Unit",
+   "reqd": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-08-06 13:11:15.130027",
+ "modified": "2025-09-02 12:16:45.478525",
  "modified_by": "Administrator",
  "module": "Climoro Onboarding",
  "name": "Mobile Combustion Transportation Method",

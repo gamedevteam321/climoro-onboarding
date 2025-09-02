@@ -287,3 +287,18 @@ def get_stationary_fuel_efs(fuel_type, fuel_name, unit_preference=None, region="
             "not_found": True,
             "error": f"Error: {str(e)[:100]}"
         }
+
+@frappe.whitelist()
+def insert_doc_ignoring_permissions(doc: dict):
+    """Insert a document bypassing role permissions.
+    Expects `doc` as a dict with a valid `doctype`.
+    """
+    if isinstance(doc, str):
+        import json
+        doc = json.loads(doc)
+    if not isinstance(doc, dict) or not doc.get("doctype"):
+        frappe.throw("Invalid payload: missing doctype")
+    new_doc = frappe.get_doc(doc)
+    new_doc.insert(ignore_permissions=True)
+    frappe.db.commit()
+    return new_doc.name

@@ -3,7 +3,7 @@
  "allow_copy": 1,
  "allow_import": 1,
  "allow_rename": 1,
- "creation": "2025-01-27 10:00:00.000000",
+ "creation": "2025-01-27 10:00:00",
  "doctype": "DocType",
  "editable_grid": 1,
  "engine": "InnoDB",
@@ -11,7 +11,7 @@
   "chemical_name",
   "chemical_formula",
   "gwp_ar4_100yr",
-  "gwp_ar5_100yr", 
+  "gwp_ar5_100yr",
   "gwp_ar6_100yr",
   "gwp_ar6_20yr",
   "gwp_ar6_500yr",
@@ -38,74 +38,74 @@
    "reqd": 1
   },
   {
+   "description": "IPCC AR4 100-year Global Warming Potential",
    "fieldname": "gwp_ar4_100yr",
    "fieldtype": "Float",
    "in_list_view": 1,
    "in_standard_filter": 1,
-   "label": "GWP AR4 (100yr)",
-   "description": "IPCC AR4 100-year Global Warming Potential"
+   "label": "GWP AR4 (100yr)"
   },
   {
+   "description": "IPCC AR5 100-year Global Warming Potential",
    "fieldname": "gwp_ar5_100yr",
    "fieldtype": "Float",
    "in_list_view": 1,
    "in_standard_filter": 1,
-   "label": "GWP AR5 (100yr)",
-   "description": "IPCC AR5 100-year Global Warming Potential"
+   "label": "GWP AR5 (100yr)"
   },
   {
+   "description": "IPCC AR6 100-year Global Warming Potential",
    "fieldname": "gwp_ar6_100yr",
    "fieldtype": "Float",
    "in_list_view": 1,
    "in_standard_filter": 1,
    "label": "GWP AR6 (100yr)",
-   "description": "IPCC AR6 100-year Global Warming Potential",
    "reqd": 1
   },
   {
+   "description": "IPCC AR6 20-year Global Warming Potential",
    "fieldname": "gwp_ar6_20yr",
    "fieldtype": "Float",
    "in_list_view": 1,
    "in_standard_filter": 1,
-   "label": "GWP AR6 (20yr)",
-   "description": "IPCC AR6 20-year Global Warming Potential"
+   "label": "GWP AR6 (20yr)"
   },
   {
+   "description": "IPCC AR6 500-year Global Warming Potential",
    "fieldname": "gwp_ar6_500yr",
    "fieldtype": "Float",
    "in_list_view": 1,
    "in_standard_filter": 1,
-   "label": "GWP AR6 (500yr)",
-   "description": "IPCC AR6 500-year Global Warming Potential"
+   "label": "GWP AR6 (500yr)"
   },
   {
+   "description": "IPCC Assessment Report and Chapter reference",
    "fieldname": "ipcc_source",
    "fieldtype": "Data",
    "in_list_view": 1,
    "in_standard_filter": 1,
-   "label": "IPCC Source",
-   "description": "IPCC Assessment Report and Chapter reference"
+   "label": "IPCC Source"
   },
   {
+   "description": "Additional notes or special considerations",
    "fieldname": "notes",
    "fieldtype": "Text",
-   "label": "Notes",
-   "description": "Additional notes or special considerations"
+   "label": "Notes"
   },
   {
-   "default": 1,
+   "default": "1",
+   "description": "Whether this GWP value is currently active for use",
    "fieldname": "is_active",
    "fieldtype": "Check",
    "in_list_view": 1,
    "in_standard_filter": 1,
-   "label": "Is Active",
-   "description": "Whether this GWP value is currently active for use"
+   "label": "Is Active"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-01-27 10:00:00.000000",
+ "modified": "2025-01-27 10:00:00",
  "modified_by": "Administrator",
  "module": "Climoro Onboarding",
  "name": "GWP Reference",
@@ -142,4 +142,4 @@
  "sort_order": "ASC",
  "states": [],
  "track_changes": 1
-} 
+}

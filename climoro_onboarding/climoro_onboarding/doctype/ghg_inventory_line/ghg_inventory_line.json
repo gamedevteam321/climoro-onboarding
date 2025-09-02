@@ -1,7 +1,7 @@
 {
  "actions": [],
  "allow_rename": 1,
- "creation": "2024-01-01 00:00:00.000000",
+ "creation": "2024-01-01 00:00:00",
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
@@ -39,19 +39,19 @@
    "fieldname": "ghg_type",
    "fieldtype": "Select",
    "label": "GHG Type",
-   "options": "CO₂\nCH₄\nN₂O\nHFCs\nPFCs\nSF₆\nNF₃\nAggregate",
+   "options": "CO\u2082\nCH\u2084\nN\u2082O\nHFCs\nPFCs\nSF\u2086\nNF\u2083\nAggregate",
    "reqd": 1
   },
   {
    "fieldname": "emissions_current",
    "fieldtype": "Float",
-   "label": "Current Year Emissions (tCO₂e)",
+   "label": "Current Year Emissions (tCO\u2082e)",
    "reqd": 1
   },
   {
    "fieldname": "emissions_base",
    "fieldtype": "Float",
-   "label": "Base Year Emissions (tCO₂e)"
+   "label": "Base Year Emissions (tCO\u2082e)"
   },
   {
    "fieldname": "change_pct",
@@ -63,14 +63,16 @@
  "index_web_pages_for_search": 1,
  "istable": 1,
  "links": [],
- "modified": "2024-01-01 00:00:00.000000",
+ "modified": "2024-01-01 00:00:00",
  "modified_by": "Administrator",
  "module": "Climoro Onboarding",
  "name": "GHG Inventory Line",
  "owner": "Administrator",
  "permissions": [],
+ "row_format": "Dynamic",
  "sort_field": "modified",
  "sort_order": "DESC",
+ "states": [],
  "track_changes": 1,
  "track_views": 1
 }

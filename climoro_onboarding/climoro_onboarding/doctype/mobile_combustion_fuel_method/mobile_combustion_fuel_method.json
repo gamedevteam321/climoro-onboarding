@@ -26,7 +26,7 @@
   "en20",
   "etco2eq",
   "company",
-  "unit"
+  "company_unit"
  ],
  "fields": [
   {
@@ -135,7 +135,7 @@
    "label": "Calculated Emissions"
   },
   {
-   "description": "Calculated CO2 Emission = Fuel Used \u00d7 EFCO2",
+   "description": "Calculated CO2 Emission = Fuel Used × EFCO2",
    "fieldname": "eco2",
    "fieldtype": "Float",
    "in_list_view": 1,
@@ -145,7 +145,7 @@
    "read_only": 1
   },
   {
-   "description": "Calculated CH4 Emission = Fuel Used \u00d7 EFCH4",
+   "description": "Calculated CH4 Emission = Fuel Used × EFCH4",
    "fieldname": "ech4",
    "fieldtype": "Float",
    "in_list_view": 1,
@@ -155,7 +155,7 @@
    "read_only": 1
   },
   {
-   "description": "Calculated N2O Emission = Fuel Used \u00d7 EFN20",
+   "description": "Calculated N2O Emission = Fuel Used × EFN20",
    "fieldname": "en20",
    "fieldtype": "Float",
    "in_list_view": 1,
@@ -186,18 +186,18 @@
   },
   {
    "description": "Unit identifier for scope reporting",
-   "fieldname": "unit",
+   "fieldname": "company_unit",
    "fieldtype": "Data",
    "in_list_view": 1,
    "in_standard_filter": 1,
-   "label": "Unit",
+   "label": "Company Unit",
    "reqd": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-08-29 15:10:36.763104",
+ "modified": "2025-09-02 11:56:00.519992",
  "modified_by": "Administrator",
  "module": "Climoro Onboarding",
  "name": "Mobile Combustion Fuel Method",

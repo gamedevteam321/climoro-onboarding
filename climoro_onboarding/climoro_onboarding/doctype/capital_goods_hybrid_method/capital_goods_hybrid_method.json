@@ -1,0 +1,212 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "color": "#8b5cf6",
+ "creation": "2025-08-25 13:08:23.582130",
+ "description": "Hybrid Method for calculating emissions from capital goods",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "date",
+  "invoice",
+  "method_type",
+  "supplier_scope_1",
+  "supplier_scope_2",
+  "unit",
+  "material_name",
+  "material_quantity",
+  "material_ef",
+  "transport_name",
+  "transport_quantity",
+  "transport_ef",
+  "waste_name",
+  "waste_quantity",
+  "waste_ef",
+  "total_emissions",
+  "notes",
+  "company",
+  "company_unit"
+ ],
+ "fields": [
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Date",
+   "reqd": 1,
+   "width": "100"
+  },
+  {
+   "fieldname": "invoice",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Invoice",
+   "width": "120"
+  },
+  {
+   "default": "Hybrid Method",
+   "fieldname": "method_type",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Method Type",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "supplier_scope_1",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Supplier Scope 1",
+   "width": "120"
+  },
+  {
+   "default": "0",
+   "fieldname": "supplier_scope_2",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Supplier Scope 2",
+   "width": "120"
+  },
+  {
+   "fieldname": "unit",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Unit Selection",
+   "options": "Tonnes\nGrams\nPieces\nMilileters\nLiters\nMeters\nKM\nMiles\nKG",
+   "reqd": 1,
+   "width": "100"
+  },
+  {
+   "fieldname": "material_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Material Name",
+   "width": "150"
+  },
+  {
+   "default": "0",
+   "fieldname": "material_quantity",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Material Quantity",
+   "width": "120"
+  },
+  {
+   "default": "0",
+   "fieldname": "material_ef",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Material EF",
+   "width": "120"
+  },
+  {
+   "fieldname": "transport_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Transport Name",
+   "width": "150"
+  },
+  {
+   "default": "0",
+   "fieldname": "transport_quantity",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Transport Quantity",
+   "width": "120"
+  },
+  {
+   "default": "0",
+   "fieldname": "transport_ef",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Transport EF",
+   "width": "120"
+  },
+  {
+   "fieldname": "waste_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Waste Name",
+   "width": "150"
+  },
+  {
+   "default": "0",
+   "fieldname": "waste_quantity",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Waste Quantity",
+   "width": "120"
+  },
+  {
+   "default": "0",
+   "fieldname": "waste_ef",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Waste EF",
+   "width": "120"
+  },
+  {
+   "fieldname": "total_emissions",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "ETCO2eq",
+   "read_only": 1,
+   "width": "120"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text Editor",
+   "label": "Notes",
+   "width": "300"
+  },
+  {
+   "description": "Company name for scope reporting",
+   "fieldname": "company",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Company",
+   "reqd": 1
+  },
+  {
+   "description": "Unit identifier for scope reporting",
+   "fieldname": "company_unit",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Company Unit",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "icon": "fa-cogs",
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-02 12:16:42.621224",
+ "modified_by": "Administrator",
+ "module": "Climoro Onboarding",
+ "name": "Capital Goods Hybrid Method",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "search_fields": "date",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "date"
+}

@@ -19,7 +19,7 @@
   "ef",
   "etco2eq",
   "company",
-  "unit"
+  "company_unit"
  ],
  "fields": [
   {
@@ -112,18 +112,18 @@
   },
   {
    "description": "Unit identifier for scope reporting",
-   "fieldname": "unit",
+   "fieldname": "company_unit",
    "fieldtype": "Data",
    "in_list_view": 1,
    "in_standard_filter": 1,
-   "label": "Unit",
+   "label": "Company Unit",
    "reqd": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-08-29 15:10:37.931059",
+ "modified": "2025-09-01 16:16:40.319859",
  "modified_by": "Administrator",
  "module": "Climoro Onboarding",
  "name": "Electricity Purchased",

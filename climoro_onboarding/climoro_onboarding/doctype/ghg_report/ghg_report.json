@@ -1,7 +1,7 @@
 {
  "actions": [],
  "allow_rename": 1,
- "creation": "2024-01-01 00:00:00.000000",
+ "creation": "2024-01-01 00:00:00",
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
@@ -65,10 +65,10 @@
  ],
  "fields": [
   {
+   "collapsible": 1,
    "fieldname": "title_page",
    "fieldtype": "Section Break",
-   "label": "Title Page",
-   "collapsible": 1
+   "label": "Title Page"
   },
   {
    "fieldname": "report_title",
@@ -110,10 +110,10 @@
    "label": "Prepared By"
   },
   {
+   "collapsible": 1,
    "fieldname": "disclaimer",
    "fieldtype": "Section Break",
-   "label": "Disclaimer",
-   "collapsible": 1
+   "label": "Disclaimer"
   },
   {
    "fieldname": "disclaimer_text",
@@ -121,10 +121,10 @@
    "label": "Disclaimer Text"
   },
   {
+   "collapsible": 1,
    "fieldname": "acknowledgements",
    "fieldtype": "Section Break",
-   "label": "Acknowledgements",
-   "collapsible": 1
+   "label": "Acknowledgements"
   },
   {
    "fieldname": "acknowledgements_text",
@@ -132,10 +132,10 @@
    "label": "Acknowledgements Text"
   },
   {
+   "collapsible": 1,
    "fieldname": "citation_information",
    "fieldtype": "Section Break",
-   "label": "Citation Information",
-   "collapsible": 1
+   "label": "Citation Information"
   },
   {
    "fieldname": "citation_text",
@@ -143,10 +143,10 @@
    "label": "Citation Text"
   },
   {
+   "collapsible": 1,
    "fieldname": "copyright_notice",
    "fieldtype": "Section Break",
-   "label": "Copyright Notice",
-   "collapsible": 1
+   "label": "Copyright Notice"
   },
   {
    "fieldname": "copyright_notice_text",
@@ -154,23 +154,23 @@
    "label": "Copyright Notice Text"
   },
   {
+   "collapsible": 1,
    "fieldname": "table_of_contents",
    "fieldtype": "Section Break",
-   "label": "Table of Contents",
-   "collapsible": 1
+   "label": "Table of Contents"
   },
   {
+   "description": "Auto-generated table of contents based on document sections",
    "fieldname": "toc_note",
    "fieldtype": "HTML Editor",
    "label": "Table of Contents",
-   "read_only": 1,
-   "description": "Auto-generated table of contents based on document sections"
+   "read_only": 1
   },
   {
+   "collapsible": 1,
    "fieldname": "purpose_of_this_report",
    "fieldtype": "Section Break",
-   "label": "Purpose of This Report",
-   "collapsible": 1
+   "label": "Purpose of This Report"
   },
   {
    "fieldname": "purpose_objectives",
@@ -188,10 +188,10 @@
    "label": "Responsibilities"
   },
   {
+   "default": "Annual",
    "fieldname": "frequency",
    "fieldtype": "Data",
-   "label": "Frequency",
-   "default": "Annual"
+   "label": "Frequency"
   },
   {
    "fieldname": "structure_format",
@@ -209,22 +209,22 @@
    "label": "Dissemination Policy"
   },
   {
+   "collapsible": 1,
    "fieldname": "introduction",
    "fieldtype": "Section Break",
-   "label": "Introduction",
-   "collapsible": 1
+   "label": "Introduction"
   },
   {
+   "default": "Annual GHG emissions inventory and management report",
    "fieldname": "report_type",
    "fieldtype": "Data",
-   "label": "Report Type",
-   "default": "Annual GHG emissions inventory and management report"
+   "label": "Report Type"
   },
   {
+   "default": "This report has been prepared in accordance with ISO 14064-1:2018.",
    "fieldname": "compliance_statement",
    "fieldtype": "Small Text",
-   "label": "Compliance Statement",
-   "default": "This report has been prepared in accordance with ISO 14064-1:2018."
+   "label": "Compliance Statement"
   },
   {
    "fieldname": "verification_status",
@@ -232,16 +232,16 @@
    "label": "Verification Status"
   },
   {
+   "default": "IPCC AR6",
    "fieldname": "gwp_values",
    "fieldtype": "Data",
-   "label": "GWP Values",
-   "default": "IPCC AR6"
+   "label": "GWP Values"
   },
   {
+   "collapsible": 1,
    "fieldname": "organization_description",
    "fieldtype": "Section Break",
-   "label": "Organization Description",
-   "collapsible": 1
+   "label": "Organization Description"
   },
   {
    "fieldname": "org_overview",
@@ -254,10 +254,10 @@
    "label": "GHG Policies and Strategies"
   },
   {
+   "collapsible": 1,
    "fieldname": "organizational_boundaries",
    "fieldtype": "Section Break",
-   "label": "Organizational Boundaries",
-   "collapsible": 1
+   "label": "Organizational Boundaries"
   },
   {
    "fieldname": "ghg_boundary_line",
@@ -266,10 +266,10 @@
    "options": "GHG Boundary Line"
   },
   {
+   "collapsible": 1,
    "fieldname": "reporting_boundaries",
    "fieldtype": "Section Break",
-   "label": "Reporting Boundaries",
-   "collapsible": 1
+   "label": "Reporting Boundaries"
   },
   {
    "fieldname": "criteria_significance",
@@ -287,10 +287,10 @@
    "label": "Exclusions"
   },
   {
+   "collapsible": 1,
    "fieldname": "ghg_inventory_results",
    "fieldtype": "Section Break",
-   "label": "GHG Inventory Results",
-   "collapsible": 1
+   "label": "GHG Inventory Results"
   },
   {
    "fieldname": "base_year",
@@ -330,10 +330,10 @@
    "options": "GHG Scope2 Dual Line"
   },
   {
+   "collapsible": 1,
    "fieldname": "ghg_reductions_and_removals",
    "fieldtype": "Section Break",
-   "label": "GHG Reductions and Removals Enhancements",
-   "collapsible": 1
+   "label": "GHG Reductions and Removals Enhancements"
   },
   {
    "fieldname": "ghg_reduction_line",
@@ -342,10 +342,10 @@
    "options": "GHG Reduction Line"
   },
   {
+   "collapsible": 1,
    "fieldname": "data_management_and_quality",
    "fieldtype": "Section Break",
-   "label": "Data Management and Quality",
-   "collapsible": 1
+   "label": "Data Management and Quality"
   },
   {
    "fieldname": "activity_data_sources",
@@ -358,10 +358,10 @@
    "label": "Quality Assurance"
   },
   {
+   "collapsible": 1,
    "fieldname": "appendices",
    "fieldtype": "Section Break",
-   "label": "Appendices",
-   "collapsible": 1
+   "label": "Appendices"
   },
   {
    "fieldname": "appendix_calculations",
@@ -381,7 +381,7 @@
  ],
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2024-01-01 00:00:00.000000",
+ "modified": "2024-01-01 00:00:00",
  "modified_by": "Administrator",
  "module": "Climoro Onboarding",
  "name": "GHG Report",
@@ -412,9 +412,10 @@
    "write": 1
   }
  ],
- "print_format": "GHG Report (ISO 14064-1)",
+ "row_format": "Dynamic",
  "sort_field": "modified",
  "sort_order": "DESC",
+ "states": [],
  "track_changes": 1,
  "track_views": 1
 }

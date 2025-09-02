@@ -1,0 +1,126 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "color": "#3b82f6",
+ "creation": "2025-08-25 13:08:23.295972",
+ "description": "Supplier-Specific Method for calculating emissions from capital goods",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "date",
+  "method_type",
+  "quantity",
+  "unit",
+  "emission_factor",
+  "total_emissions",
+  "notes",
+  "company",
+  "company_unit"
+ ],
+ "fields": [
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Date",
+   "reqd": 1,
+   "width": "100"
+  },
+  {
+   "default": "Supplier-Specific Method",
+   "fieldname": "method_type",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Method Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "quantity",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Quantity of Capital Goods Purchased (A)",
+   "reqd": 1,
+   "width": "120"
+  },
+  {
+   "fieldname": "unit",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Unit Selection",
+   "options": "Grams\nPieces\nMilileters\nLiters\nMeters\nKM\nMiles\nKG\nTonnes",
+   "reqd": 1,
+   "width": "100"
+  },
+  {
+   "fieldname": "emission_factor",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "EF (Supplier-specific) (B)",
+   "reqd": 1,
+   "width": "150"
+  },
+  {
+   "fieldname": "total_emissions",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "ETCO2eq",
+   "read_only": 1,
+   "width": "120"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text Editor",
+   "label": "Notes",
+   "width": "300"
+  },
+  {
+   "description": "Company name for scope reporting",
+   "fieldname": "company",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Company",
+   "reqd": 1
+  },
+  {
+   "description": "Unit identifier for scope reporting",
+   "fieldname": "company_unit",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Company Unit",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "icon": "fa-handshake",
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-02 12:16:41.201194",
+ "modified_by": "Administrator",
+ "module": "Climoro Onboarding",
+ "name": "Capital Goods Supplier Specific Method",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "search_fields": "date",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "date"
+}

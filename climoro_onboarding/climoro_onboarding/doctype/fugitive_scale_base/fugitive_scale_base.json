@@ -30,7 +30,7 @@
   "x5_conversion",
   "etco2eq",
   "company",
-  "unit"
+  "company_unit"
  ],
  "fields": [
   {
@@ -51,11 +51,10 @@
   },
   {
    "fieldname": "gas_type",
-   "fieldtype": "Link",
+   "fieldtype": "Data",
    "in_list_view": 1,
    "in_standard_filter": 1,
    "label": "Type of Gas",
-   "options": "GWP Reference",
    "reqd": 1
   },
   {
@@ -182,18 +181,18 @@
   },
   {
    "description": "Unit identifier for scope reporting",
-   "fieldname": "unit",
+   "fieldname": "company_unit",
    "fieldtype": "Data",
    "in_list_view": 1,
    "in_standard_filter": 1,
-   "label": "Unit",
+   "label": "Company Unit",
    "reqd": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-08-29 15:10:37.653118",
+ "modified": "2025-09-01 16:37:02.087580",
  "modified_by": "Administrator",
  "module": "Climoro Onboarding",
  "name": "Fugitive Scale Base",
@@ -221,6 +220,13 @@
    "report": 1,
    "role": "All",
    "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Data Analyst",
    "write": 1
   }
  ],

@@ -1,0 +1,121 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-08-25 15:03:24.835318",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "s_no",
+  "date",
+  "transport_mode",
+  "num_employees",
+  "pct_using_mode",
+  "avg_commute_distance",
+  "work_days_per_year",
+  "emission_factor",
+  "ef_unit",
+  "total_emissions"
+ ],
+ "fields": [
+  {
+   "fieldname": "s_no",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "S.No",
+   "reqd": 1
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "transport_mode",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Transport Mode"
+  },
+  {
+   "fieldname": "num_employees",
+   "fieldtype": "Int",
+   "label": "# of Employees"
+  },
+  {
+   "fieldname": "pct_using_mode",
+   "fieldtype": "Float",
+   "label": "% Using Mode"
+  },
+  {
+   "fieldname": "avg_commute_distance",
+   "fieldtype": "Float",
+   "label": "Avg. Commute Distance (km)"
+  },
+  {
+   "fieldname": "work_days_per_year",
+   "fieldtype": "Int",
+   "label": "Work Days/Year"
+  },
+  {
+   "fieldname": "emission_factor",
+   "fieldtype": "Float",
+   "label": "Emission Factor"
+  },
+  {
+   "default": "kg CO2e/p-km",
+   "fieldname": "ef_unit",
+   "fieldtype": "Data",
+   "label": "EF Unit"
+  },
+  {
+   "fieldname": "total_emissions",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Total Emissions",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-02 12:16:36.894905",
+ "modified_by": "Administrator",
+ "module": "Climoro Onboarding",
+ "name": "Employee Commuting Average Data",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

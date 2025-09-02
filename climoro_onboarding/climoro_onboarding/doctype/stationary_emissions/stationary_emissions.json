@@ -25,7 +25,7 @@
   "en20",
   "etco2eq",
   "company",
-  "unit"
+  "company_unit"
  ],
  "fields": [
   {
@@ -97,7 +97,7 @@
    "in_list_view": 1,
    "in_standard_filter": 1,
    "label": "Unit Selection",
-   "options": "Tonnes\nkg\nLitre\nm\u00b3",
+   "options": "Tonnes\nkg\nLitre\nm³",
    "reqd": 1
   },
   {
@@ -167,18 +167,18 @@
   },
   {
    "description": "Unit identifier for scope reporting",
-   "fieldname": "unit",
+   "fieldname": "company_unit",
    "fieldtype": "Data",
    "in_list_view": 1,
    "in_standard_filter": 1,
-   "label": "Unit",
+   "label": "Company Unit",
    "reqd": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-08-29 15:10:36.331864",
+ "modified": "2025-09-02 12:16:44.721502",
  "modified_by": "Administrator",
  "module": "Climoro Onboarding",
  "name": "Stationary Emissions",
@@ -210,14 +210,9 @@
   },
   {
    "create": 1,
-   "delete": 0,
-   "email": 0,
-   "export": 0,
-   "print": 0,
    "read": 1,
    "report": 1,
    "role": "Data Analyst",
-   "share": 0,
    "write": 1
   }
  ],
