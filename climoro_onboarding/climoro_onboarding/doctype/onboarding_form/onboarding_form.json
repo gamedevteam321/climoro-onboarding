@@ -177,7 +177,19 @@
   "rejected_by",
   "rejection_reason",
   "method_of_calculation_option_f",
-  "method_of_calculation_option_g"
+  "method_of_calculation_option_g",
+  "cement_questions_section",
+  "cement_raw_material_supply",
+  "cement_preparation_raw_materials",
+  "cement_kiln_operation",
+  "cement_grinding_blending",
+  "cement_onsite_transport",
+  "cement_offsite_transport",
+  "cement_onsite_power_generation",
+  "cement_room_heating_cooling",
+  "aluminium_co2_method_section",
+  "aluminium_co2_calculation_method",
+  "aluminium_pfc_calculation_method"
  ],
  "fields": [
   {
@@ -1075,6 +1087,88 @@
    "fieldname": "method_of_calculation_option_g",
    "fieldtype": "Check",
    "label": "Digital MRU and IoT-Based System"
+  },
+  {
+   "fieldname": "cement_questions_section",
+   "fieldtype": "Section Break",
+   "label": "Cement Industry Specific Questions",
+   "depends_on": "sub_industry_type"
+  },
+  {
+   "fieldname": "cement_raw_material_supply",
+   "fieldtype": "Select",
+   "label": "Raw material supply (quarrying, mining, crushing)",
+   "options": "Yes\nNo\nNA",
+   "depends_on": "sub_industry_type"
+  },
+  {
+   "fieldname": "cement_preparation_raw_materials",
+   "fieldtype": "Select",
+   "label": "Preparation of raw materials, fuels and additives",
+   "options": "Yes\nNo\nNA",
+   "depends_on": "sub_industry_type"
+  },
+  {
+   "fieldname": "cement_kiln_operation",
+   "fieldtype": "Select",
+   "label": "Kiln operation (pyro-processing)",
+   "options": "Yes\nNo\nNA",
+   "depends_on": "sub_industry_type"
+  },
+  {
+   "fieldname": "cement_grinding_blending",
+   "fieldtype": "Select",
+   "label": "Cement grinding, blending",
+   "options": "Yes\nNo\nNA",
+   "depends_on": "sub_industry_type"
+  },
+  {
+   "fieldname": "cement_onsite_transport",
+   "fieldtype": "Select",
+   "label": "On-site (internal) transport",
+   "options": "Yes\nNo\nNA",
+   "depends_on": "sub_industry_type"
+  },
+  {
+   "fieldname": "cement_offsite_transport",
+   "fieldtype": "Select",
+   "label": "Off-site transport with company-owned fleets",
+   "options": "Yes\nNo\nNA",
+   "depends_on": "sub_industry_type"
+  },
+  {
+   "fieldname": "cement_onsite_power_generation",
+   "fieldtype": "Select",
+   "label": "On-site power generation",
+   "options": "Yes\nNo\nNA",
+   "depends_on": "sub_industry_type"
+  },
+  {
+   "fieldname": "cement_room_heating_cooling",
+   "fieldtype": "Select",
+   "label": "Room heating / cooling",
+   "options": "Yes\nNo\nNA",
+   "depends_on": "sub_industry_type"
+  },
+  {
+   "fieldname": "aluminium_co2_method_section",
+   "fieldtype": "Section Break",
+   "label": "Aluminium CO2 & PFC Emission Calculation Methods",
+   "depends_on": "sub_industry_type"
+  },
+  {
+   "fieldname": "aluminium_co2_calculation_method",
+   "fieldtype": "Select",
+   "label": "CO2 Emission Calculation Method",
+   "options": "Prebake CO2\nSoderberg CO2\nAlternative CO2\nDefault CO2",
+   "depends_on": "sub_industry_type"
+  },
+  {
+   "fieldname": "aluminium_pfc_calculation_method",
+   "fieldtype": "Select",
+   "label": "PFC Emission Calculation Method",
+   "options": "PFC's Emission\nDefault PFC's Emission",
+   "depends_on": "sub_industry_type"
   },
   {
    "fieldname": "created_at",

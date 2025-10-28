@@ -387,7 +387,14 @@ def update_step_fields(doc, step_data, step_number):
             "method_of_calculation_option_a", "method_of_calculation_option_b",
             "method_of_calculation_option_c", "method_of_calculation_option_d",
             "method_of_calculation_option_e", "method_of_calculation_option_f",
-            "method_of_calculation_option_g"
+            "method_of_calculation_option_g",
+            # Aluminium CO2 & PFC Emission Calculation Methods
+            "aluminium_co2_calculation_method", "aluminium_pfc_calculation_method",
+            # Cement Industry Specific Questions
+            "cement_raw_material_supply", "cement_preparation_raw_materials",
+            "cement_kiln_operation", "cement_grinding_blending",
+            "cement_onsite_transport", "cement_offsite_transport",
+            "cement_onsite_power_generation", "cement_room_heating_cooling"
         ]
         for field in calc_fields:
             if field in step_data:

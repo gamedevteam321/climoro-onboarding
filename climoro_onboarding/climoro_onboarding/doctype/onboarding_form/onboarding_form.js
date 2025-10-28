@@ -1250,6 +1250,39 @@ function updateIndustrySpecificFields(frm) {
 	console.log('🏭 Should show NF3:', shouldShowNF3);
 	safeToggle('gases_to_report_nf3', shouldShowNF3, true);
 	
+	// Define aluminium industry that should show aluminium methods
+	const aluminiumIndustries = [
+		'Aluminum'
+	];
+	
+	const shouldShowAluminium = subIndustryType && aluminiumIndustries.includes(subIndustryType);
+	console.log('🏭 Should show aluminium methods:', shouldShowAluminium);
+	
+	// Define cement industries that should show cement questions
+	const cementIndustries = [
+		'Cement & Lime Production',
+		'Cement/Concrete On-site Mixing'
+	];
+	
+	const shouldShowCement = subIndustryType && cementIndustries.includes(subIndustryType);
+	console.log('🏭 Should show cement questions:', shouldShowCement);
+	
+	// Show/hide aluminium methods section and fields
+	safeToggle('aluminium_co2_method_section', shouldShowAluminium, false);
+	safeToggle('aluminium_co2_calculation_method', shouldShowAluminium, true);
+	safeToggle('aluminium_pfc_calculation_method', shouldShowAluminium, true);
+	
+	// Show/hide cement questions section and fields
+	safeToggle('cement_questions_section', shouldShowCement, false);
+	safeToggle('cement_raw_material_supply', shouldShowCement, true);
+	safeToggle('cement_preparation_raw_materials', shouldShowCement, true);
+	safeToggle('cement_kiln_operation', shouldShowCement, true);
+	safeToggle('cement_grinding_blending', shouldShowCement, true);
+	safeToggle('cement_onsite_transport', shouldShowCement, true);
+	safeToggle('cement_offsite_transport', shouldShowCement, true);
+	safeToggle('cement_onsite_power_generation', shouldShowCement, true);
+	safeToggle('cement_room_heating_cooling', shouldShowCement, true);
+	
 	// If process option is hidden and was selected, clear it
 	if (!shouldShowProcess && frm.doc.scope_1_options_process) {
 		frm.set_value('scope_1_options_process', 0);
@@ -1258,5 +1291,33 @@ function updateIndustrySpecificFields(frm) {
 	// If NF3 is hidden and was selected, clear it
 	if (!shouldShowNF3 && frm.doc.gases_to_report_nf3) {
 		frm.set_value('gases_to_report_nf3', 0);
+	}
+	
+	// If aluminium methods are hidden, clear all aluminium field values
+	if (!shouldShowAluminium) {
+		const aluminiumFields = [
+			'aluminium_co2_calculation_method',
+			'aluminium_pfc_calculation_method'
+		];
+		aluminiumFields.forEach(field => {
+			if (frm.doc[field]) {
+				frm.set_value(field, '');
+			}
+		});
+	}
+	
+	// If cement questions are hidden, clear all cement field values
+	if (!shouldShowCement) {
+		const cementFields = [
+			'cement_raw_material_supply', 'cement_preparation_raw_materials',
+			'cement_kiln_operation', 'cement_grinding_blending',
+			'cement_onsite_transport', 'cement_offsite_transport',
+			'cement_onsite_power_generation', 'cement_room_heating_cooling'
+		];
+		cementFields.forEach(field => {
+			if (frm.doc[field]) {
+				frm.set_value(field, '');
+			}
+		});
 	}
 }

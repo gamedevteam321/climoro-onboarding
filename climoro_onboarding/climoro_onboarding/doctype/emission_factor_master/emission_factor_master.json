@@ -154,12 +154,11 @@
   }
  ],
  "grid_page_length": 50,
- "in_create": 1,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2025-08-18 13:03:08.797347",
+ "modified": "2025-10-14 15:20:02.091316",
  "modified_by": "Administrator",
- "module": "climoro onboarding",
+ "module": "Climoro Onboarding",
  "name": "Emission Factor Master",
  "owner": "Administrator",
  "permissions": [
@@ -211,7 +210,6 @@
   }
  ],
  "quick_entry": 1,
- "read_only": 1,
  "row_format": "Dynamic",
  "sort_field": "modified",
  "sort_order": "DESC",
